@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+}
+li{
+    list-style-type: none;
+}
+
+.header{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px 20px;
+    background-color: bisque;
+
+}
+
+.header .logo {
+    width: 30%;
+}
+
+.header nav {
+    flex-grow: 1;
+}
+
+.header  nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 
+}
+.categories , .products , .reviews{
+    padding: 30px 20px;
+    text-align: center;
+    gap:20px;
+
+}
+
+.categories-container , .products-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 30px;
+    gap: 20px
+}
+
+.category  , .product{
+    width: 30%;
+    border: 1px solid #ccc;
+    padding: 30px 0;
+
+}
